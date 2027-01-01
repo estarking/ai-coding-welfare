@@ -6,6 +6,10 @@ AI Coding 福利站导航的自动变动记录：站点上下线、额度调整�
 
 > 只记录会影响「值不值得注册」的字段。探测被站点 WAF 拦下时不记在线状态变化，避免机房 IP 被拦被误报成掉线。
 
+## 2027-01-01
+
+- 📢 Claude Agent 发了公告：## 退款与售后通道 未兑换兑换码/未交付订单请先联系核办，勿直接投诉发卡平台： - [站内工单申请退款](https://claudeagent.com.cn/tickets/?category=undelivered_refund&ref=refund)（原路或登记 TRC2 <sub>19:51 UTC</sub>
+
 ## 2026-12-29
 
 - 🟢 AnyRouter 恢复在线 <sub>19:56 UTC</sub>
